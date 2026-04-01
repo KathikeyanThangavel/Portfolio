@@ -1,0 +1,167 @@
+.navbar {
+  display:-webkit-flex;
+  justify-content: space-between;
+  align-items:center;
+  background-color: #333;
+  color:black;
+  padding: 1rem;
+  position:sticky;
+  top: 0;
+  overflow: hidden;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li {
+  margin:  2.5rem;
+}
+
+.navbar a {
+  font-size: 2.5rem;
+  text-decoration: none;
+  font-weight: bold;
+  color:green;
+}
+
+.navbar a:hover {
+  box-shadow: 8px 8px 0px var(--text-color), -8px -8px 0px var(--text-color);
+  color:blue;
+}
+
+.navbar a:active {
+  color: white; /* Highlight color for active links */
+}
+
+.menu {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+
+.text{
+  
+  color:rgb(57, 8, 8);
+  white-space: pre-wrap;
+  font-weight:bold;
+  text-align:left;
+  font-size: 40px;
+  padding-left: 200px;
+
+  
+}
+ 
+.description {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.img_1{
+   padding-top: 50px;
+   display:flex;
+   padding-left: 300px;
+   width: 200px;
+   height: 400px;
+   
+  
+}
+#section2 {
+  height: 900px;
+  background-color: pink; 
+  padding-top: 100px;/* Adjust based on your nav height */
+  margin-top: -50px; /* Counteract the padding for scroll positioning */
+  scroll-margin-top: 40px; /* For smooth scrolling behavior */ 
+}
+
+#section3 {
+  height: 900px;
+  background-color:rgb(196, 239, 149) ;
+  padding-top: 80px; /* Adjust based on your nav height */
+  margin-top: -80px; /* Counteract the padding for scroll positioning */
+  scroll-margin-top: 80px; /* For smooth scrolling behavior */
+  
+}
+.about{
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.content{
+  font-size: 60px;
+  text-align: center;
+ 
+}
+.content2{
+  text-align: justify;
+  font-size: 30px;
+  padding-right: 300px;
+  padding-left: 200px;
+}
+.tools{
+  padding-right: 600px;
+  width: 100px;
+}
+
+#section4 {
+  height: 900px;
+  background-color: rgb(129, 235, 164);
+  padding-top: 50px; /* Adjust based on your nav height */
+  margin-top: -80px; /* Counteract the padding for scroll positioning */
+  scroll-margin-top: 80px; /* For smooth scrolling behavior */
+}
+.head{
+  text-align: center;
+  font-size:60px;
+
+}
+.projectlist{
+  font-size: 40px;
+}
+.projectlist:hover{
+  box-shadow: 8px 8px 0px var(--text-color), -8px -8px 0px var(--text-color);
+
+}
+
+#section5 {
+  height: 900px;
+  color: black;
+  background-color: rgb(236, 151, 138);
+  padding-top: 80px; /* Adjust based on your nav height */
+  margin-top: -80px; /* Counteract the padding for scroll positioning */
+  scroll-margin-top: 80px; /* For smooth scrolling behavior */
+}
+.title1{
+  font-size: 5rem;
+  font-weight:lighter;
+  text-align: center;
+  text-decoration: none;
+  color:black;
+}
+.mailid{
+  font-size: 2rem;
+  font-weight:lighter;
+  text-decoration: none;
+  color:black;
+}
+.phone{
+  font-size: 2rem;
+  font-weight:lighter;
+  text-decoration: none;
+  color:black;
+}
+.phone:hover{
+  
+}
